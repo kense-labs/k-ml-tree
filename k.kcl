@@ -1,6 +1,6 @@
 package {
     name = "ml_tree"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1687 K 决策树 (科学计算与智能 / 传统机器学习)"

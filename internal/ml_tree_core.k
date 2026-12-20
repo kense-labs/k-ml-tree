@@ -1,4 +1,4 @@
-namespace core;
+namespace ml_tree_core;
 
 import std;
 
