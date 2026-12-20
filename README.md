@@ -1,6 +1,6 @@
 # k-ml-tree
 
-K1687 · 决策树 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1687 · 决策树 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 CART 二分类决策树 Gini 不纯度最优分裂搜索器，输出最佳阈值、Gini 增益与左右子节点样本数。
 
@@ -11,7 +11,7 @@ CART 二分类决策树 Gini 不纯度最优分裂搜索器，输出最佳阈值
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ml_tree;`：
 
 ```sh
-k add kense-labs/k-ml-tree --version "^0.1.0"
+k add kense-labs/k-ml-tree --version "^0.1.1"
 k lock
 k audit
 ```
