@@ -13,5 +13,17 @@ fn main() {
     let bad = ml_tree::split_node(flat_x[..], y3[..]);
     assert(!bad.ok && bad.rc == 3);
     assert(ml_tree::tree_diagnostic(bad.rc) == "no valid feature split exists");
+
+    let s1 = [1.0];
+    let y1 = [0];
+    let b1 = ml_tree::split_node(s1[..], y1[..]);
+    assert(!b1.ok && b1.rc == 1);
+    let ybad = [0, 2];
+    let x2 = [1.0, 2.0];
+    let b2 = ml_tree::split_node(x2[..], ybad[..]);
+    assert(!b2.ok && b2.rc == 2);
+    assert(ml_tree::tree_diagnostic(0) == "ok");
+    assert(ml_tree::tree_diagnostic(1) == "need at least 2 labeled samples");
+    assert(ml_tree::tree_diagnostic(2) == "labels must be binary (0 or 1)");
     print("E2E OK");
 }
