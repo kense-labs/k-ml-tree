@@ -12,14 +12,14 @@ struct SplitResult {
     right_n:   i64  = 0,
 }
 
-fn tree_diagnostic(rc: i64) -> const u8[:] {
+inline fn tree_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "need at least 2 labeled samples"; }
     if rc == 2 { return "labels must be binary (0 or 1)"; }
     return "no valid feature split exists";
 }
 
-fn split_node(xs: const f64[:], ys: const i64[:]) -> SplitResult {
+inline fn split_node(xs: const f64[:], ys: const i64[:]) -> SplitResult {
     let n = xs.len;
     if n < 2 || ys.len != n {
         return SplitResult { ok: false, rc: 1, .. };
